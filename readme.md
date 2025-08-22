@@ -19,5 +19,13 @@
 
 ## 💿 Installation
 
-```bash
-npm install imgbb-uploader
+```sh
+yarn add darksadasyt-imgbb-scraper
+```
+
+or
+
+```sh
+npm i darksadasyt-imgbb-scraper
+```
+
