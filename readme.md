@@ -1,6 +1,6 @@
-# 📦 imgbb-uploader
+# 📦 darksadasyt-imgbb-scraper
 
-`imgbb-uploader` is a lightweight Node.js module to upload images to [ImgBB](https://imgbb.com/) and retrieve direct image URLs along with full metadata.
+`darksadasyt-imgbb-scraper` is a lightweight Node.js module to upload images to [ImgBB](https://imgbb.com/) and retrieve direct image URLs along with full metadata.
 
 ---
 
